@@ -6,9 +6,9 @@ namespace Rimba\Can\Support;
 
 use Illuminate\Filesystem\Filesystem;
 
-final class RimbaSourceScanner
+final readonly class RimbaSourceScanner
 {
-    public function __construct(private readonly Filesystem $filesystem) {}
+    public function __construct(private Filesystem $filesystem) {}
 
     public function scan(): array
     {

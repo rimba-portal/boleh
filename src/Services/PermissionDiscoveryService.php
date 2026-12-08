@@ -16,10 +16,10 @@ use Rimba\Can\Support\PermissionDescription;
 use Rimba\Can\Support\PermissionName;
 use Rimba\Can\Support\RimbaSourceScanner;
 
-final class PermissionDiscoveryService
+final readonly class PermissionDiscoveryService
 {
     public function __construct(
-        private readonly RimbaSourceScanner $rimbaSourceScanner,
+        private RimbaSourceScanner $rimbaSourceScanner,
     ) {}
 
     /**

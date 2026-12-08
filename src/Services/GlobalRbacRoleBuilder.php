@@ -13,12 +13,12 @@ use Spatie\Permission\PermissionRegistrar;
 
 final class GlobalRbacRoleBuilder
 {
-    private const MANAGED_PANELS = [
+    private const array MANAGED_PANELS = [
         'admin',
         'team',
     ];
 
-    private const MANAGED_LEVELS = [
+    private const array MANAGED_LEVELS = [
         'viewer' => [
             'viewAny',
             'view',
@@ -40,7 +40,7 @@ final class GlobalRbacRoleBuilder
         ],
     ];
 
-    private const STANDARD_LEVELS = [
+    private const array STANDARD_LEVELS = [
         'viewer' => [
             'viewAny',
             'view',
